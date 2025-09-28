@@ -1,4 +1,4 @@
-package dev.aikyn;
+package dev;
 
 import java.io.FileWriter;
 import java.io.IOException;

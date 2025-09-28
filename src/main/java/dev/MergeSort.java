@@ -1,4 +1,4 @@
-package dev.aikyn;
+package dev;
 
 public class MergeSort {
     private static final int CUTOFF = 16;

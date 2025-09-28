@@ -1,4 +1,4 @@
-package dev.aikyn;
+package dev;
 
 public final class Point {
     private final double x;
